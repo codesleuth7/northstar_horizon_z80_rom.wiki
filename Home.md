@@ -63,7 +63,7 @@ PASS:04
 ---------------------------------------------------------------
 Comments:
 
-Each command is a single letter, no enter needed, and no option for correction like backspace.
+Each command is a single letter, no enter needed, and no option for correction like backspace. Input is not case sensitive.
 
 The Map and Test functions use a very simple write/read pattern test, this is not intended to be exhaustive.
 
