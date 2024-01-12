@@ -78,3 +78,5 @@ The display command will abort on any input from the console.
 The Intel-HEX command waits for valid Intel-HEX lines input on the console. Each line includes the destination address and a checksum.
 
 The HEX values are echoed without CR/LF, and any checksum error will print an ERR. This works best with some delay after each line.
+
+Some early versions of the Intel 8251 serial IC had bugs that would glitch on volumes of rapid data. Adding delay between characters or replacing the 8251 chip with a newer version will fix this issue.
