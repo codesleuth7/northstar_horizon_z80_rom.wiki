@@ -1,8 +1,7 @@
 Welcome to the northstar_horizon_z80_rom wiki!
 
 Here is a usage example:
-`
-F000
+`F000
 )>?
 Boot Map Test Edit Fill Go Disp Loop Intel-hex
 
@@ -57,8 +56,7 @@ PASS:02
 PASS:03
 PASS:04
 
-)>
-`
+)>`
 ---------------------------------------------------------------
 Comments:
 Each command is a single letter, no <CR> needed.
