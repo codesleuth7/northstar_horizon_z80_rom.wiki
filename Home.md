@@ -62,11 +62,19 @@ PASS:04
 ```
 ---------------------------------------------------------------
 Comments:
+
 Each command is a single letter, no <CR> needed.
+
 The Map and Test functions use a very simple write/read pattern test, this is not intended to be exhaustive.
+
 The Test command will continue until aborted from any input from the console.
+
 Any prompt for an address or value is expecting HEX input and will abort with any invalid character.
+
 The Loop command is designed to write/read to a single address repeatedly to capture the event on a scope, exit by typing any char.
+
 The display command will abort on any input from the console.
+
 The Intel-HEX command waits for valid Intel-HEX lines input on the console. Each line includes the destination address and a checksum.
-The HEX values are echoed, and any checksum error will print an ERROR message. This works best with some delay after each line.
+
+The HEX values are echoed, and any checksum error will print an ERR. This works best with some delay after each line.
